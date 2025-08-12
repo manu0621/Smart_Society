@@ -1,0 +1,277 @@
+package org.apache.jsp;
+
+import javax.servlet.*;
+import javax.servlet.http.*;
+import javax.servlet.jsp.*;
+
+public final class about_jsp extends org.apache.jasper.runtime.HttpJspBase
+    implements org.apache.jasper.runtime.JspSourceDependent {
+
+  private static final JspFactory _jspxFactory = JspFactory.getDefaultFactory();
+
+  private static java.util.List<String> _jspx_dependants;
+
+  private org.glassfish.jsp.api.ResourceInjector _jspx_resourceInjector;
+
+  public java.util.List<String> getDependants() {
+    return _jspx_dependants;
+  }
+
+  public void _jspService(HttpServletRequest request, HttpServletResponse response)
+        throws java.io.IOException, ServletException {
+
+    PageContext pageContext = null;
+    HttpSession session = null;
+    ServletContext application = null;
+    ServletConfig config = null;
+    JspWriter out = null;
+    Object page = this;
+    JspWriter _jspx_out = null;
+    PageContext _jspx_page_context = null;
+
+    try {
+      response.setContentType("text/html;charset=UTF-8");
+      pageContext = _jspxFactory.getPageContext(this, request, response,
+      			null, true, 8192, true);
+      _jspx_page_context = pageContext;
+      application = pageContext.getServletContext();
+      config = pageContext.getServletConfig();
+      session = pageContext.getSession();
+      out = pageContext.getOut();
+      _jspx_out = out;
+      _jspx_resourceInjector = (org.glassfish.jsp.api.ResourceInjector) application.getAttribute("com.sun.appserv.jsp.resource.injector");
+
+      out.write("\n");
+      out.write("\n");
+      out.write("\n");
+      out.write("<!DOCTYPE html>\n");
+      out.write("\n");
+      out.write("<html lang=\"en\">\n");
+      out.write("\n");
+      out.write("<head>\n");
+      out.write("    <title>About us</title>\n");
+      out.write("    <meta charset=\"utf-8\">\n");
+      out.write("    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n");
+      out.write("\n");
+      out.write("  \n");
+      out.write("    <link rel=\"stylesheet\" href=\"css/bootstrap.min.css\">\n");
+      out.write("    <link rel=\"stylesheet\" href=\"css/templatemo.css\">\n");
+      out.write("    <link rel=\"stylesheet\" href=\"css/custom.css\">\n");
+      out.write("\n");
+      out.write("    <!-- Load fonts style after rendering the layout styles -->\n");
+      out.write("    <link rel=\"stylesheet\" href=\"https://fonts.googleapis.com/css2?family=Roboto:wght@100;200;300;400;500;700;900&display=swap\">\n");
+      out.write("    <link rel=\"stylesheet\" href=\"css/fontawesome.min.css\">\n");
+      out.write("\n");
+      out.write("</head>\n");
+      out.write("\n");
+      out.write("<body>\n");
+      out.write("    <!-- Start Top Nav -->\n");
+      out.write("    <nav class=\"navbar navbar-expand-lg bg-dark navbar-light d-none d-lg-block\" id=\"templatemo_nav_top\">\n");
+      out.write("        <div class=\"container text-light\">\n");
+      out.write("            <div class=\"w-100 d-flex justify-content-between\">\n");
+      out.write("                \n");
+      out.write("            </div>\n");
+      out.write("        </div>\n");
+      out.write("    </nav>\n");
+      out.write("    <!-- Close Top Nav -->\n");
+      out.write("\n");
+      out.write("\n");
+      out.write("    <!-- Header -->\n");
+      out.write("    <nav class=\"navbar navbar-expand-lg navbar-light shadow\">\n");
+      out.write("        <div class=\"container d-flex justify-content-between align-items-center\">\n");
+      out.write("\n");
+      out.write("            <a class=\"navbar-brand text-success logo h1 align-self-center\" href=\"index.html\">\n");
+      out.write("              Smart Society\n");
+      out.write("            </a>\n");
+      out.write("\n");
+      out.write("            <button class=\"navbar-toggler border-0\" type=\"button\" data-bs-toggle=\"collapse\" data-bs-target=\"#templatemo_main_nav\" aria-controls=\"navbarSupportedContent\" aria-expanded=\"false\" aria-label=\"Toggle navigation\">\n");
+      out.write("                <span class=\"navbar-toggler-icon\"></span>\n");
+      out.write("            </button>\n");
+      out.write("\n");
+      out.write("            <div class=\"align-self-center collapse navbar-collapse flex-fill  d-lg-flex justify-content-lg-between\" id=\"templatemo_main_nav\">\n");
+      out.write("                <div class=\"flex-fill\">\n");
+      out.write("                    <ul class=\"nav navbar-nav d-flex justify-content-between mx-lg-auto\">\n");
+      out.write("                         <li class=\"nav-item\">\n");
+      out.write("                            <a class=\"nav-link\" href=\"ResidentHomepage.jsp\">Home</a>\n");
+      out.write("                        </li>\n");
+      out.write("                        <li class=\"nav-item\">\n");
+      out.write("                            <a class=\"nav-link\" href=\"SearchTotalCharges.jsp\">Charges</a>\n");
+      out.write("                        </li>\n");
+      out.write("                        <li class=\"nav-item\">\n");
+      out.write("                            <a class=\"nav-link\" href=\"SearchEvent.jsp\">Event</a>\n");
+      out.write("                        </li>\n");
+      out.write("                        <li class=\"nav-item\">\n");
+      out.write("                            <a class=\"nav-link\" href=\"\">Logout</a>\n");
+      out.write("                        </li>\n");
+      out.write("                    </ul>\n");
+      out.write("                </div>\n");
+      out.write("                \n");
+      out.write("\n");
+      out.write("        </div>\n");
+      out.write("    </nav>\n");
+      out.write("    <!-- Close Header -->\n");
+      out.write("\n");
+      out.write("    <!-- Modal -->\n");
+      out.write("    <div class=\"modal fade bg-white\" id=\"templatemo_search\" tabindex=\"-1\" role=\"dialog\" aria-labelledby=\"exampleModalLabel\" aria-hidden=\"true\">\n");
+      out.write("        <div class=\"modal-dialog modal-lg\" role=\"document\">\n");
+      out.write("            <div class=\"w-100 pt-1 mb-5 text-right\">\n");
+      out.write("                <button type=\"button\" class=\"btn-close\" data-bs-dismiss=\"modal\" aria-label=\"Close\"></button>\n");
+      out.write("            </div>\n");
+      out.write("            <form action=\"\" method=\"get\" class=\"modal-content modal-body border-0 p-0\">\n");
+      out.write("                <div class=\"input-group mb-2\">\n");
+      out.write("                    <input type=\"text\" class=\"form-control\" id=\"inputModalSearch\" name=\"q\" placeholder=\"Search ...\">\n");
+      out.write("                    <button type=\"submit\" class=\"input-group-text bg-success text-light\">\n");
+      out.write("                        <i class=\"fa fa-fw fa-search text-white\"></i>\n");
+      out.write("                    </button>\n");
+      out.write("                </div>\n");
+      out.write("            </form>\n");
+      out.write("        </div>\n");
+      out.write("    </div>\n");
+      out.write("\n");
+      out.write("\n");
+      out.write("\n");
+      out.write("    <section class=\"bg-success py-5\">\n");
+      out.write("        <div class=\"container\">\n");
+      out.write("            <div class=\"row align-items-center py-5\">\n");
+      out.write("                <div class=\"col-md-8 text-white\">\n");
+      out.write("                    <h1>About Us</h1>\n");
+      out.write("                    <p>\n");
+      out.write("                       As soon as you refuse to accept the change, you fail!\n");
+      out.write("        You must choose smart society management software to keep your society running smoothly with the lowest effort.\n");
+      out.write("        If you are looking for the best solution, our website might be the right choice. \n");
+      out.write("        Our website incorporates each necessary feature and keeps upgrading itself as per the requirement.\n");
+      out.write("        Now you can manage the entire society with just a few clicks using this website.\n");
+      out.write("                    </p>\n");
+      out.write("                </div>\n");
+      out.write("                <div class=\"col-md-4\">\n");
+      out.write("                    <img src=\"img/about2.jpg\" alt=\"About Hero\">\n");
+      out.write("                </div>\n");
+      out.write("            </div>\n");
+      out.write("        </div>\n");
+      out.write("    </section>\n");
+      out.write("    <!-- Close Banner -->\n");
+      out.write("\n");
+      out.write("    <!-- Start Section -->\n");
+      out.write("    <section class=\"container py-5\">\n");
+      out.write("        <div class=\"row text-center pt-5 pb-3\">\n");
+      out.write("            <div class=\"col-lg-6 m-auto\">\n");
+      out.write("                <h1 class=\"h1\">Our Services</h1>\n");
+      out.write("                <p class=\"text\">“Managing residential societies using these Online society management solutions keep all concerned people aware of the events. With sophisticated Email and SMS alerts, instant notification, and contact and document management modules; members discover it convenient and fast.”</p>\n");
+      out.write("        \n");
+      out.write("            </div>\n");
+      out.write("        </div>\n");
+      out.write("        <div class=\"row\">\n");
+      out.write("\n");
+      out.write("            <div class=\"col-md-6 col-lg-3 pb-5\">\n");
+      out.write("                <div class=\"h-100 py-5 services-icon-wap shadow\">\n");
+      out.write("                    <div class=\"h1 text-success text-center\"><i class=\"fa fa-truck fa-lg\"></i></div>\n");
+      out.write("                    <h2 class=\"h5 mt-4 text-center\">Smart devices</h2>\n");
+      out.write("                </div>\n");
+      out.write("            </div>\n");
+      out.write("\n");
+      out.write("            <div class=\"col-md-6 col-lg-3 pb-5\">\n");
+      out.write("                <div class=\"h-100 py-5 services-icon-wap shadow\">\n");
+      out.write("                    <div class=\"h1 text-success text-center\"><i class=\"fas fa-exchange-alt\"></i></div>\n");
+      out.write("                    <h2 class=\"h5 mt-4 text-center\">Security</h2>\n");
+      out.write("                </div>\n");
+      out.write("            </div>\n");
+      out.write("\n");
+      out.write("            <div class=\"col-md-6 col-lg-3 pb-5\">\n");
+      out.write("                <div class=\"h-100 py-5 services-icon-wap shadow\">\n");
+      out.write("                    <div class=\"h1 text-success text-center\"><i class=\"fa fa-percent\"></i></div>\n");
+      out.write("                    <h2 class=\"h5 mt-4 text-center\">\tBill Generation</h2>\n");
+      out.write("                </div>\n");
+      out.write("            </div>\n");
+      out.write("\n");
+      out.write("            <div class=\"col-md-6 col-lg-3 pb-5\">\n");
+      out.write("                <div class=\"h-100 py-5 services-icon-wap shadow\">\n");
+      out.write("                    <div class=\"h1 text-success text-center\"><i class=\"fa fa-user\"></i></div>\n");
+      out.write("                    <h2 class=\"h5 mt-4 text-center\">24 Hours Service</h2>\n");
+      out.write("                </div>\n");
+      out.write("            </div>\n");
+      out.write("        </div>\n");
+      out.write("    </section>\n");
+      out.write("    <!-- End Section -->\n");
+      out.write("\n");
+      out.write("    \n");
+      out.write("\n");
+      out.write("    <!-- Start Footer -->\n");
+      out.write("    <footer class=\"bg-dark\" id=\"tempaltemo_footer\">\n");
+      out.write("        <div class=\"container\">\n");
+      out.write("            <div class=\"row\">\n");
+      out.write("\n");
+      out.write("                <div class=\"col-md-4 pt-5\">\n");
+      out.write("                    <h2 class=\"h2 text-success border-bottom pb-3 border-light logo\">Smart Society</h2>\n");
+      out.write("                    <ul class=\"list-unstyled text-light footer-link-list\">\n");
+      out.write("                        <li>\n");
+      out.write("                            <i class=\"fas fa-map-marker-alt fa-fw\"></i>\n");
+      out.write("                            Nivasa Anaya Pune\n");
+      out.write("                        </li>\n");
+      out.write("                        <li>\n");
+      out.write("                            <i class=\"fa fa-phone fa-fw\"></i>\n");
+      out.write("                            <a class=\"text-decoration-none\" href=\"tel:010-020-0340\">7939897564</a>\n");
+      out.write("                        </li>\n");
+      out.write("                        <li>\n");
+      out.write("                            <i class=\"fa fa-envelope fa-fw\"></i>\n");
+      out.write("                            <a class=\"text-decoration-none\" href=\"mailto:info@company.com\">info@company.com</a>\n");
+      out.write("                        </li>\n");
+      out.write("                    </ul>\n");
+      out.write("                </div>\n");
+      out.write("\n");
+      out.write("              \n");
+      out.write("\n");
+      out.write("                <div class=\"col-md-4 pt-5\">\n");
+      out.write("                    <h2 class=\"h2 text-light border-bottom pb-3 border-light\">Further Info</h2>\n");
+      out.write("                    <ul class=\"list-unstyled text-light footer-link-list\">\n");
+      out.write("                        <li><a class=\"text-decoration-none\" href=\"clienthome.jsp\">Home</a></li>\n");
+      out.write("                        <li><a class=\"text-decoration-none\" href=\"contactus.jsp\">Contact Us</a></li>\n");
+      out.write("                       \n");
+      out.write("                        <li><a class=\"text-decoration-none\" href=\"SearchEvent.jsp\">Event</a></li>\n");
+      out.write("                        <li><a class=\"text-decoration-none\" href=\"SearchService.jsp\">Services</a></li>\n");
+      out.write("                    </ul>\n");
+      out.write("                </div>\n");
+      out.write("\n");
+      out.write("            </div>\n");
+      out.write("\n");
+      out.write("          \n");
+      out.write("                </div>\n");
+      out.write("            \n");
+      out.write("\n");
+      out.write("        <div class=\"w-100 bg-black py-3\">\n");
+      out.write("            <div class=\"container\">\n");
+      out.write("                <div class=\"row pt-2\">\n");
+      out.write("                    <div class=\"col-12\">\n");
+      out.write("                        <p class=\"text-left text-light\">\n");
+      out.write("                        <marquee> Designed by Shweta Sutar and Sanika Sable</marquee>\n");
+      out.write("                        </p>\n");
+      out.write("                    </div>\n");
+      out.write("                </div>\n");
+      out.write("            </div>\n");
+      out.write("        </div>\n");
+      out.write("\n");
+      out.write("    </footer>\n");
+      out.write("    <!-- End Footer -->\n");
+      out.write("\n");
+      out.write("    <!-- Start Script -->\n");
+      out.write("    <script src=\"assets/js/jquery-1.11.0.min.js\"></script>\n");
+      out.write("    <script src=\"assets/js/jquery-migrate-1.2.1.min.js\"></script>\n");
+      out.write("    <script src=\"assets/js/bootstrap.bundle.min.js\"></script>\n");
+      out.write("    <script src=\"assets/js/templatemo.js\"></script>\n");
+      out.write("    <script src=\"assets/js/custom.js\"></script>\n");
+      out.write("    <!-- End Script -->\n");
+      out.write("</body>\n");
+      out.write("\n");
+      out.write("</html>");
+    } catch (Throwable t) {
+      if (!(t instanceof SkipPageException)){
+        out = _jspx_out;
+        if (out != null && out.getBufferSize() != 0)
+          out.clearBuffer();
+        if (_jspx_page_context != null) _jspx_page_context.handlePageException(t);
+        else throw new ServletException(t);
+      }
+    } finally {
+      _jspxFactory.releasePageContext(_jspx_page_context);
+    }
+  }
+}

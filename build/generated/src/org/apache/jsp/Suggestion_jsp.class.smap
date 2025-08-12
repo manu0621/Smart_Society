@@ -1,0 +1,26 @@
+SMAP
+Suggestion_jsp.java
+JSP
+*S JSP
+*F
++ 0 Suggestion.jsp
+Suggestion.jsp
++ 1 dbconnection.jsp
+dbconnection.jsp
+*L
+5:50
+5#1,13:51
+18,4:65
+21,4:69
+6#0,23:72
+29,2:96
+30,71:98
+101,11:170
+111,4:181
+115:185,3
+116,3:188
+119:191,3
+120,13:194
+133,13:208
+145,18:221
+*E

@@ -1,0 +1,22 @@
+SMAP
+Smartsecurity_jsp.java
+JSP
+*S JSP
+*F
++ 0 Smartsecurity.jsp
+Smartsecurity.jsp
++ 1 dbconnection.jsp
+dbconnection.jsp
+*L
+5:50
+5#1,13:51
+18,4:65
+21,4:69
+6#0,124:72
+131,16:198
+146,2:214
+148,4:216,3
+152,3:228
+155,2:232
+156,38:234
+*E

@@ -1,0 +1,22 @@
+SMAP
+ResidentHomepage_jsp.java
+JSP
+*S JSP
+*F
++ 0 ResidentHomepage.jsp
+ResidentHomepage.jsp
++ 1 dbconnection.jsp
+dbconnection.jsp
+*L
+5,5:50
+5#1,13:54
+18,4:68
+21,4:72
+9#0,10:75
+19,3:86
+21,18:89
+39:107,3
+40,17:110
+57:127,3
+58,72:130
+*E

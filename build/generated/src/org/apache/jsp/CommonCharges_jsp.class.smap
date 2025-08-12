@@ -1,0 +1,22 @@
+SMAP
+CommonCharges_jsp.java
+JSP
+*S JSP
+*F
++ 0 CommonCharges.jsp
+CommonCharges.jsp
++ 1 dbconnection.jsp
+dbconnection.jsp
+*L
+5:50
+5#1,13:51
+18,4:65
+21,4:69
+6#0,81:72
+87,10:154
+96,6:164
+102:170,3
+103,30:173
+133,14:204
+146,19:218
+*E

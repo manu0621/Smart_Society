@@ -1,0 +1,22 @@
+SMAP
+OtherServices_jsp.java
+JSP
+*S JSP
+*F
++ 0 OtherServices.jsp
+OtherServices.jsp
++ 1 dbconnection.jsp
+dbconnection.jsp
+*L
+5,4:50
+5#1,13:53
+18,4:67
+21,4:71
+8#0,81:74
+89,10:156
+98,6:166
+104:172,3
+105,35:175
+140,14:211
+153,20:225
+*E
